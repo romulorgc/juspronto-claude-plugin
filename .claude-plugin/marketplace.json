@@ -1,0 +1,19 @@
+{
+  "name": "juspronto",
+  "owner": {
+    "name": "Kode On Tecnologia",
+    "url": "https://juspronto.com.br"
+  },
+  "metadata": {
+    "description": "Plugin do JusPronto para o Claude: o conector do escritório e rotinas de advogado."
+  },
+  "plugins": [
+    {
+      "name": "juspronto",
+      "source": "./juspronto",
+      "description": "Conecta o Claude ao JusPronto e traz 21 rotinas de advogado: prazos, cálculo de tempestividade, intimações, leitura Map-Reduce de autos gigantes, legislação federal oficial, busca semântica e OCR em autos, jurisprudência oficial, cálculos judiciais e minutas conferidas.",
+      "version": "2.2.0",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "juspronto",
+  "displayName": "JusPronto",
+  "version": "2.2.0",
+  "license": "UNLICENSED",
+  "icon": "./icon.svg",
+  "description": "Conecta o Claude ao JusPronto, o sistema do escritório de advocacia, e traz vinte e uma rotinas auditadas: prazos, cálculo de tempestividade, intimações, análise Map-Reduce de autos gigantes, busca semântica e OCR em autos, legislação federal oficial do Senado, jurisprudência oficial (STF, STJ, art. 927 CPC e TJDFT), cálculos judiciais e minutas conferidas com citação de folha.",
+  "author": {
+    "name": "Kode On Tecnologia",
+    "url": "https://juspronto.com.br"
+  },
+  "homepage": "https://juspronto.com.br/mcp",
+  "documentationUrl": "https://juspronto.com.br/developers",
+  "privacyPolicyUrl": "https://juspronto.com.br/privacidade",
+  "termsOfServiceUrl": "https://juspronto.com.br/termos",
+  "supportUrl": "https://juspronto.com.br/contato",
+  "keywords": ["advocacia", "processos", "prazos", "autos", "peticoes", "brasil"]
+}

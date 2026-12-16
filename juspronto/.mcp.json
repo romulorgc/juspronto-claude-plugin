@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "juspronto": {
+      "type": "http",
+      "url": "https://api.juspronto.com.br/api/mcp"
+    }
+  }
+}
